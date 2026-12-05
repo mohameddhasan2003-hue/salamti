@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bleu">#FF0E7C86</color>
+    <color name="bleu_clair">#FF14B8A6</color>
+    <color name="bleu_fonce">#FF0B2B3A</color>
+    <color name="fond">#FFF2F8F8</color>
+    <color name="bordure">#FFE0EDEF</color>
+    <color name="gris">#FF5B7080</color>
+    <color name="rouge">#FFE5484D</color>
+    <color name="blanc_transparent">#26FFFFFF</color>
+
+    <color name="menthe">#FFD9F2F0</color>
+    <color name="vert">#FF138A5B</color>
+    <color name="vert_clair">#FFDDF5E8</color>
+    <color name="rouge_clair">#FFFDE7E8</color>
+    <color name="gris_clair">#FFE9EFF1</color>
+</resources>

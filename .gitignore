@@ -1,0 +1,13 @@
+﻿# Projets Android et Spring Boot : fichiers générés
+build/
+.gradle/
+.idea/
+target/
+local.properties
+*.iml
+# Copie partielle inutile
+android_main/
+# Fichiers lourds ou personnels
+*.pdf
+*.docx
+backend/src/main/resources/application.properties

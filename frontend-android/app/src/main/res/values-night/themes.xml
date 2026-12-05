@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Salamti" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/bleu</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/bleu_clair</item>
+        <item name="colorSecondaryContainer">@color/menthe</item>
+        <item name="colorOnSecondaryContainer">@color/bleu</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="android:windowBackground">@color/fond</item>
+        <item name="android:textColorHint">@color/gris</item>
+        <item name="android:statusBarColor">@color/bleu</item>
+    </style>
+
+    <style name="Theme.Salamti" parent="Base.Theme.Salamti" />
+</resources>

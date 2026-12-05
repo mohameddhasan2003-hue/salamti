@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/dNom"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/fond_champ"
+        android:hint="@string/t_nom"
+        android:inputType="textCapSentences"
+        android:maxLength="100"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:textColor="@color/bleu_fonce" />
+
+    <TextView
+        android:id="@+id/dErreur"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/rouge"
+        android:textSize="13sp"
+        android:visibility="gone" />
+</LinearLayout>

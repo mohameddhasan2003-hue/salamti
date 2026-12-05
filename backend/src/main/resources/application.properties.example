@@ -1,0 +1,26 @@
+﻿spring.application.name=salamti-backend
+server.port=8081
+
+# Base MySQL crÃ©Ã©e avec Salamti_schema_mysql.sql (XAMPP : utilisateur root, sans mot de passe)
+spring.datasource.url=jdbc:mysql://localhost:3306/salamti?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Africa/Tunis&characterEncoding=UTF-8
+spring.datasource.username=root
+spring.datasource.password=A_REMPLACER
+
+# Les tables existent dÃ©jÃ  : Hibernate ne doit pas les modifier
+spring.jpa.hibernate.ddl-auto=none
+spring.jpa.open-in-view=false
+spring.jpa.show-sql=false
+spring.jpa.database-platform=org.hibernate.dialect.MariaDBDialect
+
+# Pas d'utilisateur par dÃ©faut gÃ©nÃ©rÃ© par Spring Security
+spring.autoconfigure.exclude=org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration
+
+# Jeton JWT : changez cette clÃ© (Base64, 256 bits minimum) avant toute mise en ligne
+salamti.jwt.secret=A_REMPLACER
+salamti.jwt.expiration-ms=86400000
+
+# Compte administrateur crÃ©Ã© au premier dÃ©marrage s'il n'existe pas (Ã  changer)
+salamti.admin.email=admin@salamti.tn
+salamti.admin.password=A_REMPLACER
+
+

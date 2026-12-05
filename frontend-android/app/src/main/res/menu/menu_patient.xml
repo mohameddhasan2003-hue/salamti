@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_accueil"
+        android:icon="@drawable/ic_accueil"
+        android:title="Accueil" />
+    <item
+        android:id="@+id/nav_reserver"
+        android:icon="@drawable/ic_ajout"
+        android:title="Réserver" />
+    <item
+        android:id="@+id/nav_rdv"
+        android:icon="@drawable/ic_agenda"
+        android:title="Rendez-vous" />
+    <item
+        android:id="@+id/nav_file"
+        android:icon="@drawable/ic_file"
+        android:title="File d'attente" />
+</menu>

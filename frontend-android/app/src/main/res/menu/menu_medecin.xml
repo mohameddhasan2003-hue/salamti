@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_accueil"
+        android:icon="@drawable/ic_accueil"
+        android:title="Accueil" />
+    <item
+        android:id="@+id/nav_planning"
+        android:icon="@drawable/ic_agenda"
+        android:title="Planning" />
+    <item
+        android:id="@+id/nav_calendrier"
+        android:icon="@drawable/ic_horloge"
+        android:title="Calendrier" />
+</menu>
